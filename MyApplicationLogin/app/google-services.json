@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "137235222370",
+    "project_id": "ootd-app-bd91e",
+    "storage_bucket": "ootd-app-bd91e.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:137235222370:android:fffb2c04e915708245a63b",
+        "android_client_info": {
+          "package_name": "com.example.myapplicationlogin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD91rWlDs7w-Y4L01kW71TmrIFz3SyPjPw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
